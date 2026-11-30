@@ -1,0 +1,23 @@
+ACME PAYMENTS PROCESSOR S.A.
+Av. Demo 1234 - Buenos Aires
+C.U.I.T.: 30-00000001-9
+
+
+Comercio: RETAIL CORP S.A.
+Domicilio en: Calle Falsa 123  N° de Liq.: 99887766
+C.U.I.T.: 30-00000000-0
+
+
+- Transacciones inmediatas
+Monto presentado: 45500.00
+Monto transferido: 45136.00
+- Movimientos diferidos
+Monto a cobrar: 0.00
+Monto cobrado: 0.00
+
+QR      01.08.2026  TERM_000001  0012  0001  12500.00  100.00  900000000001  MERCADO PA
+QR      01.08.2026  TERM_000001  0012  0002   8000.00   64.00  900000000002  CUENTADNI
+QR      02.08.2026  TERM_000001  0013  0003  25000.00  200.00  900000000003  MODOBB
+Cobranza Clearing 02.08.2026  08/2026  ACREDITACION CLEARING QR                           REF001           DOC001          0.80%   45500.00          364.00-
+Factura           02.08.2026  08/2026  ARANCEL + IVA SERVICIOS QR                         REF002           FC-0001         21.00%  364.00            440.44-
+Retención         02.08.2026  08/2026  RETENCION IIBB SIRCREB                             REF003           RET-001         1.50%   45500.00          682.50-
